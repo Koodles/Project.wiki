@@ -5,8 +5,7 @@ contributors – Text Document – Lists all of the helping hands with the softw
 out – Text Document – Shows the output from the compiler, this will list compiler errors and credit the legal bodies of the software involved in compiling.
 bin – Folder
 lib – Folder – The lib folder is filled with several dll files that are required for the game to run on different operating systems.
-Resources – Folder – A folder containing several folders that act as a reference point to draw assets from so the game can have objects that function.
->>	animations – Folder – Contains the animation for the start-up animation and the animation for splashing/exploding in game.
+Resources – Folder – A folder containing several folders that act as a reference point to draw assets from so the game can have objects that function.	animations – Folder – Contains the animation for the start-up animation and the animation for splashing/exploding in game.
 	bundles – Folder – resources required to load the splash screen correctly.
 	fonts – Folder – contains all of the fonts that are used throughout the game. 
 	images – Folder – contains all of the images used throughout the game.
