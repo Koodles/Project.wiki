@@ -1,0 +1,30 @@
+Class Design
+*  A class or interface should have a single purpose (AV1000)
+*  An interface should be small and focused (AV1003)
+*  Use an interface to decouple classes from each other (AV1005)
+*  Don’t hide inherited members with the new keyword (AV1010)
+*  It should be possible to treat a derived object as if it were a base class object (AV1011)
+*  Don’t refer to derived classes from the base class (AV1013)
+*  Avoid exposing the objects an object depends on (AV1014)
+*  Avoid bidirectional dependencies (AV1020)
+*  Classes should have state and behavior (AV1025)
+
+Member Design
+* Allow properties to be set in any order (AV1100)
+* Don't use mutual exclusive properties (AV1110)
+* A method or property should do only one thing (AV1115)
+* Don't expose stateful objects through static members (AV1125)
+* Return an IEnumerable<T> or ICollection<T> instead of a concrete collection class (AV1130)
+* Properties, methods and arguments representing strings or collections should never be null (AV1135)
+* Define parameters as specific as possible (AV1137)
+
+Miscellaneous Design
+* Throw exceptions rather than returning status values (AV1200)
+* Provide a rich and meaningful exception message text (AV1202)
+* Don’t swallow errors by catching generic exceptions (AV1210)
+* Always check an event handler delegate for null (AV1220)
+* Properly handle exceptions in asynchronous code (AV1215)
+* Use a protected virtual method to raise each event (AV1225)
+* Don’t pass null as the sender parameter when raising an event (AV1235)
+* Use generic constraints if applicable (AV1240)
+* Evaluate the result of a LINQ expression before returning it (AV1250)
