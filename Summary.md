@@ -15,7 +15,7 @@ lib – Folder – The lib folder is filled with several dll files that are requ
 Resources – Folder – A folder containing several folders that act as a reference point to draw assets from so the game can have objects that function.
 	
 *animations – Folder – Contains the animation for the start-up animation and the animation for splashing/exploding     in game.
-* bundles – Folder – resources required to load the splash screen correctly.
+*bundles – Folder – resources required to load the splash screen correctly.
 
 *fonts – Folder – contains all of the fonts that are used throughout the game.
  
