@@ -49,23 +49,35 @@ src – Folder – contains all of the code used in Battleships.
 
 Model – Folder – Contains all of the code used for establishing a game of Battleship
 
-AIHardPlayer.vb – Visual Basic Code File - AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
+*AIHardPlayer.vb – Visual Basic Code File - AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
 
-AIMediumPlayer.vb – Visual Basic Code File – The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship.
+*AIMediumPlayer.vb – Visual Basic Code File – The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship.
 
-	AIOption.vb – Visual Basic Code File – The different AI levels.
-	AIPlayer.vb – Visual Basic Code File – The AIPlayer is a type of player. It can randomly deploy ships, it also has functionality to generate coordinates and shoot at tiles
-	AttackResult.vb – Visual Basic Code File – AttackResult gives the result after a shot has been made.
-BattleShipsGame.vb – Visual Basic Code File – the BattleShipsGame controls a big part of the game. It will add the two players to the game and make sure that both players’ ships are all deployed before starting the game.
+*AIOption.vb – Visual Basic Code File – The different AI levels.
+
+*AIPlayer.vb – Visual Basic Code File – The AIPlayer is a type of player. It can randomly deploy ships, it also has functionality to generate coordinates and shoot at tiles.
+
+*AttackResult.vb – Visual Basic Code File – AttackResult gives the result after a shot has been made.
+
+*BattleShipsGame.vb – Visual Basic Code File – the BattleShipsGame controls a big part of the game. It will add the two players to the game and make sure that both players’ ships are all deployed before starting the game.
 It also allows players to shoot and swap turns between players. It will also check if players are destroyed.
 
-	Direction.vb – Visual Basic Code File – The direction the ship can be oriented.
-	ISeaGrid.vb – Visual Basic Code File – The ISeaGrid defines the read only interface of a Grid. This allows each player to see and attack their opponent’s grid.
-	Player.vb – Visual Basic Code File – Play has its own _PlayerGrid, and can see a _EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed. A play can also attack.
-	ResultOfAttack.vb – Visual Basic Code File – The result of an attack.
-	SeaGrid.vb – Visual Basic Code File – The SeaGrid is the grid upon which the ships are deployed.
-	SeaGridAdapter.vb – Visual Basic Code File – The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile. 
-	Ship.vb – Visual Basic Code File – A Ship has all the details about itself. For example, the shipname, size, number of hits taken and the location. It’s able to add tiles, remove, hits taken and if it’s deployed or destroyed.
-	ShipName.vb – Visual Basic Code File – The names of all of the ships in the game
-	Tile.vb – Visual Basic Code File – Tile knows its location on the grid, if it is a ship and if it has been shot before.
-	TileView.vb – Visual Basic Code File – The values that are visible for a given tile. 
+*Direction.vb – Visual Basic Code File – The direction the ship can be oriented.
+
+*ISeaGrid.vb – Visual Basic Code File – The ISeaGrid defines the read only interface of a Grid. This allows each player to see and attack their opponent’s grid.
+
+*Player.vb – Visual Basic Code File – Play has its own _PlayerGrid, and can see a _EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed. A play can also attack.
+
+*ResultOfAttack.vb – Visual Basic Code File – The result of an attack.
+
+*SeaGrid.vb – Visual Basic Code File – The SeaGrid is the grid upon which the ships are deployed.
+
+*SeaGridAdapter.vb – Visual Basic Code File – The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile. 
+
+*Ship.vb – Visual Basic Code File – A Ship has all the details about itself. For example, the shipname, size, number of hits taken and the location. It’s able to add tiles, remove, hits taken and if it’s deployed or destroyed.
+
+*ShipName.vb – Visual Basic Code File – The names of all of the ships in the game.
+
+*Tile.vb – Visual Basic Code File – Tile knows its location on the grid, if it is a ship and if it has been shot before.
+
+*TileView.vb – Visual Basic Code File – The values that are visible for a given tile. 
