@@ -1,4 +1,5 @@
 ![](https://images-2.discordapp.net/.eJwFwdENwiAQANBdGADuAO-wO5iYOAAhlEBNWxo4v4y7-95XfcauFtVErrkYs24z97HqKX2kWnTtve4lXdvUuR8miaTcjnLKNGiZ2DF7RAiAdwsGiQkdh3AjB548WPPKo5Rzti4RPDBSRHCEGJ8P_b6q-v0B6lcn9Q.NhQ2KSg38mUmd7UyRQtb_r5O9i4.jpg?width=400&height=175)
+
 run – Shell Script – Runs Battleship so that it can be played.
 
 build – Shell Script – Compiles the code in the created so that the executable file functions.
