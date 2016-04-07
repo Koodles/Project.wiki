@@ -30,15 +30,25 @@ Under the Resource folder is these following folders:
 src – Folder – contains all of the code used in Battleships.
 
 * DeploymentController.vb – Visual Basic Code File – The DeploymentController controls the players actions during the deployment phase.
+
 * DiscoveryController.vb – Visual Basic Code File – The battle phase is handled by the DiscorveryController. 
+
 * EndingGameController.vb – Visual Basic Code File – The EndingGameController is responsible for managing the interactions at the end of a game.
+
 * GameController.vb – Visual Basic Code File – The GameController is responsible for controlling the game, managing user input, and displaying the current state of the game.
+
 * GameLogic.vb – Visual Basic Code File – Opens the window, load resources, and opens the game loop.
+
 * GameResources.vb – Visual Basic Code File – Defines all of the resources used by the game.
+
 * HighScoreController.vb – Visual Basic Code File – Controls displaying and collecting high score data.
+
 * MenuController.vb – Visual Basic Code File – The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
-*UtilityFunctions.vb – Visual Basic Code File – This includes a number of utility methods for drawing and interacting with the Mouse. 
-     Model – Folder – Contains all of the code used for establishing a game of Battleship
+
+* UtilityFunctions.vb – Visual Basic Code File – This includes a number of utility methods for drawing and interacting with the Mouse. 
+
+Model – Folder – Contains all of the code used for establishing a game of Battleship
+
 AIHardPlayer.vb – Visual Basic Code File - AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
 
 AIMediumPlayer.vb – Visual Basic Code File – The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship.
