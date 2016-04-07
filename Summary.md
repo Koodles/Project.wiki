@@ -12,13 +12,19 @@ bin – Folder
 
 lib – Folder – The lib folder is filled with several dll files that are required for the game to run on different operating systems.
 
-Resources – Folder – A folder containing several folders that act as a reference point to draw assets from so the game can have objects that function.	
-        animations – Folder – Contains the animation for the start-up animation and the animation for splashing/exploding     in game.
+Resources – Folder – A folder containing several folders that act as a reference point to draw assets from so the game can have objects that function.
+	
+        *animations – Folder – Contains the animation for the start-up animation and the animation for splashing/exploding     in game.
 	bundles – Folder – resources required to load the splash screen correctly.
-	fonts – Folder – contains all of the fonts that are used throughout the game. 
+
+	fonts – Folder – contains all of the fonts that are used throughout the game.
+ 
 	images – Folder – contains all of the images used throughout the game.
+
 	panels – Folder – resources for loading the panels used throughout the menus.
+
 	sounds – Folder – contains all of the sound clips and back-ground music used.
+
 src – Folder – contains all of the code used in Battleships.
 DeploymentController.vb – Visual Basic Code File – The DeploymentController controls the players actions during the deployment phase.
 DiscoveryController.vb – Visual Basic Code File – The battle phase is handled by the DiscorveryController. 
