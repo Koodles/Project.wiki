@@ -1,7 +1,7 @@
 **Code**
 
 _**Deployment Controller**_
-A large section of code in Draw Deployment sub procedure is commented out. 
+A large portion of code in Draw Deployment sub procedure is commented out. 
 
 **_Game Resources_**
 The sub-procedure [NewTransparentColorImage] is not used and also being called twice or duplicate hence not sure witch one to use.
@@ -14,4 +14,9 @@ The sub-procedure [NewTransparentColorImage] is not used and also being called t
 **_Utility Functions_**
 'If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP & 'SwinGame.FillRectangle(Color.Blue, left, top, width, height) is commented out in DrawCustomField sub procedure.
 
+**_AIOption_**
+The enumeration of EASY and MEDIUM is never reference in the sub procedure [PerformSetUpMenuAction] to set the AI difficulties hence players is expected have a fixed difficulties of HARD  hence this block of code need to be analyzed. 
+
+**_ShipName_**
+Only TUG and AIRCRAFTERCARRIER are reference in the code base, TUG being reference in the DeploymentController and AIRCRAFTCARRIER is reference in SHIP. at this stage not sure where the other enum in this class should be used hence further analysed is need to determine it purpose.
 
