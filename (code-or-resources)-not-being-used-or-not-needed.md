@@ -1,4 +1,6 @@
 **Code**
+***
+
 
 **_Game Resources_**
 The sub-procedure [NewTransparentColorImage] is not used and also being called twice or duplicate hence not sure witch one to use.
@@ -21,6 +23,9 @@ Only TUG and AIRCRAFTERCARRIER are reference in the code base, TUG being referen
 'If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP & 'SwinGame.FillRectangle(Color.Blue, left, top, width, height) is commented out in DrawCustomField sub procedure.
 
 **Resources**
+
+***
+
 SwinGameStart.ogg is not used in gameResources hence it can be removed.
 fdFile.png is not used in gameResource
 fdFolder.png is not used in gameResources
