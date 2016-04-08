@@ -20,3 +20,5 @@ Only TUG and AIRCRAFTERCARRIER are reference in the code base, TUG being referen
 **_Utility Functions_**
 'If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP & 'SwinGame.FillRectangle(Color.Blue, left, top, width, height) is commented out in DrawCustomField sub procedure.
 
+**Resources**
+
