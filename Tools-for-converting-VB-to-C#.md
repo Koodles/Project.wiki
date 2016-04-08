@@ -1,3 +1,7 @@
 These tool below will convert the legacy code base to C#
-Online converter 
+Online converter: 
+***
+**TELERIK**
 http://converter.telerik.com/
+**SHARPDEVELOP**
+http://codeconverter.sharpdevelop.net/SnippetConverter.aspx 
