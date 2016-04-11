@@ -17,3 +17,8 @@ table of contents
 * [Gameplay](https://github.com/Koodles/Project/wiki/Gameplay)
 * [Overview of Gameplay](https://github.com/Koodles/Project/wiki/Overview-of-Gameplay)
 * [User Interface](https://github.com/Koodles/Project/wiki/User-Interface)
+*
+*
+*
+*
+*
