@@ -10,7 +10,7 @@ contributors – Text Document – Lists all of the helping hands with the softw
 
 out – Text Document – Shows the output from the compiler, this will list compiler errors and credit the legal bodies of the software involved in compiling.
 
-bin – Folder
+bin – Folder - contains debug folder
 
 lib – Folder – The lib folder is filled with several dll files that are required for the game to run on different operating systems.
 
