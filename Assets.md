@@ -23,7 +23,7 @@ Asset within the game
 ###  **Sounds**
 [sound when ship fire](http://www.freesoundeffects.com/free-track/missile-1-466458/)
 
-[[Sound after ship is hit aftermath]](http://www.freesoundeffects.com/free-track/burning-426779/)
+[Sound after ship is hit aftermath](http://www.freesoundeffects.com/free-track/burning-426779/)
 
 [sound when miss](https://www.youtube.com/watch?v=AxvzQ386Uao)
 
