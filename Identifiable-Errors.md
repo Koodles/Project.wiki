@@ -1,5 +1,5 @@
 Errors
-Here are some errors I found in the game that need to be fixed. 
+Here are some errors that where found in the game that need to be fixed. 
 * In the pre-game menu where the player selects where to place their ships, placing the ships on one square will result in them appearing three spots down on the grid.
 * Battleship is listed as “Pattleship” when you destroy the enemy’s battleship.
 * It says “the AI destroyed the enemy’s [unit]” instead of saying it destroyed your unit.
