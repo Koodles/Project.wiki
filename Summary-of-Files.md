@@ -49,26 +49,42 @@ Resources – Folder – A folder containing several folders that act as a refer
 
 * UtilityFunctions.cs – This includes a number of utility methods for drawing and interacting with the Mouse. 
 
-## C# src – Folder – contains all of the code used in Battleships.
+## C# Model – Folder – Contains all of the code used for establishing a game of Battleship
 
-* DeploymentController.vb – Visual Basic Code File – The DeploymentController controls the players actions during the deployment phase.
+* AIHardPlayer.cs - AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
 
-* DiscoveryController.vb – Visual Basic Code File – The battle phase is handled by the DiscorveryController. 
+* AIMediumPlayer.cs – The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship.
 
-* EndingGameController.vb – Visual Basic Code File – The EndingGameController is responsible for managing the interactions at the end of a game.
+* AIOption.cs – The different AI levels.
 
-* GameController.vb – Visual Basic Code File – The GameController is responsible for controlling the game, managing user input, and displaying the current state of the game.
+* AIPlayer.cs – The AIPlayer is a type of player. It can randomly deploy ships, it also has functionality to generate coordinates and shoot at tiles.
 
-* GameLogic.vb – Visual Basic Code File – Opens the window, load resources, and opens the game loop.
+* AttackResult.cs – AttackResult gives the result after a shot has been made.
 
-* GameResources.vb – Visual Basic Code File – Defines all of the resources used by the game.
+* BattleShipsGame.cs – the BattleShipsGame controls a big part of the game. It will add the two players to the game and make sure that both players’ ships are all deployed before starting the game.
+It also allows players to shoot and swap turns between players. It will also check if players are destroyed.
 
-* HighScoreController.vb – Visual Basic Code File – Controls displaying and collecting high score data.
+* Direction.cs – The direction the ship can be oriented.
 
-* MenuController.vb – Visual Basic Code File – The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
+* ISeaGrid.cs – The ISeaGrid defines the read only interface of a Grid. This allows each player to see and attack their opponent’s grid.
 
-* UtilityFunctions.vb – Visual Basic Code File – This includes a number of utility methods for drawing and interacting with the Mouse. 
+* Player.cs – Play has its own _PlayerGrid, and can see a _EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed. A play can also attack.
 
+* ResultOfAttack.cs – The result of an attack.
+
+* SeaGrid.cs– The SeaGrid is the grid upon which the ships are deployed.
+
+* SeaGridAdapter.cs– The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile. 
+
+* Ship.cs - A Ship has all the details about itself. For example, the shipname, size, number of hits taken and the location. It’s able to add tiles, remove, hits taken and if it’s deployed or destroyed.
+
+* ShipName.cs – Visual Basic Code File – The names of all of the ships in the game.
+ 
+* Tile.cs – Visual Basic Code File – Tile knows its location on the grid, if it is a ship and if it has been shot before.
+
+* TileView.cs – Visual Basic Code File – The values that are visible for a given tile. 
+
+###below is a list of files in the previous visual basic version
 
 VB src – Folder – contains all of the code used the previous version of Battleships.
 
