@@ -1,4 +1,4 @@
-![](https://github.com/Koodles/Project/blob/master/Images/IntroScreen.png?raw=true)
+[](https://github.com/Koodles/Project/blob/master/Images/IntroScreen.png?raw=true)
 When you boot up the game, you'll be taken here, the title screen. After pressing any key the user will be taken to the main menu.
 ![](https://github.com/Koodles/Project/blob/master/Images/MainMenuScreen.png?raw=true)
 After pressing any button at the title screen, you will be taken to the main menu. The player can choose to play against another player, check out the high scores, adjust options or quit the game.
