@@ -84,7 +84,7 @@ It also allows players to shoot and swap turns between players. It will also che
 
 * TileView.cs – Visual Basic Code File – The values that are visible for a given tile. 
 
-##below is a list of files in the previous visual basic version
+##Below is a list of files in the previous visual basic version
 
 ###VB src – Folder – contains all of the code used the previous version of Battleships.
 
