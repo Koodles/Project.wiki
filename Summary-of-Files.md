@@ -84,9 +84,9 @@ It also allows players to shoot and swap turns between players. It will also che
 
 * TileView.cs – Visual Basic Code File – The values that are visible for a given tile. 
 
-###below is a list of files in the previous visual basic version
+##below is a list of files in the previous visual basic version
 
-VB src – Folder – contains all of the code used the previous version of Battleships.
+###VB src – Folder – contains all of the code used the previous version of Battleships.
 
 * DeploymentController.vb – Visual Basic Code File – The DeploymentController controls the players actions during the deployment phase.
 
@@ -106,7 +106,7 @@ VB src – Folder – contains all of the code used the previous version of Batt
 
 * UtilityFunctions.vb – Visual Basic Code File – This includes a number of utility methods for drawing and interacting with the Mouse. 
 
-VB Model – Folder – Contains all of the code used for establishing a game of Battleship in the previous version
+###VB Model – Folder – Contains all of the code used for establishing a game of Battleship in the previous version
 
 * AIHardPlayer.vb – Visual Basic Code File - AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
 
